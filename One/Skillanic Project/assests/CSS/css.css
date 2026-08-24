@@ -1,0 +1,269 @@
+.text-center{
+    text-align:center;
+}
+
+.w-20p{
+    width:20%;
+}
+.w-80p{
+    width:80%;
+}
+.d-flex{
+    display:flex;
+}
+.header-logo{
+    width:100%;
+    height:65px;
+}
+.border-bottom{
+    border-bottom:1px solid #ccc;
+}
+.nav-menu{
+    display:flex;
+    margin:25px -36px;
+}
+
+.nav-menu li a{
+    text-decoration:none;
+    font-weight: 800;
+    font-size: 23px;
+    color:#052c52;
+}
+
+.nav-menu li{
+    list-style-type:none;
+    margin-left:45px;
+    
+}
+
+/* ---------------------------------------------Carousel banner ------------------------------------------------------ */
+/* .mt-30x{
+    margin-top:30px;
+} */
+
+.margin-bottom{
+    margin-bottom:25px;
+}
+
+/* -------------------------------------Aboutus-------------------------------- */
+.w-50p{
+    width:50%;
+}
+
+.us-flex{
+    display:flex;
+}
+.container{
+    margin:0px 7%;
+}
+.main-heading h1{
+    font-weight: 800px;
+    font-size: 27px;
+    color:#052c52
+}
+
+
+.text-center{
+  text-align:center;
+}
+/*-------------------------About-us-----------------------------*/
+.container{
+  margin:0px 7%;
+}
+.mt-70x{
+  margin-top:70px;
+}
+
+.d-flex{
+  display:flex;
+}
+.w-50p{
+  width:50%;
+}
+
+.about-img{
+  width:85%;
+  height:520px;
+}
+.main-heading h2{
+  font-size:48px;
+  font-weight: 700;
+  color:#052c52;
+  margin-bottom:25px;
+  text-align:center;
+}
+
+p{
+  line-height:27px ;
+  margin-bottom:25px;
+  text-align:center;
+  text-align:justify;
+}
+
+/*-----------------------------------------Courses----------------*/
+.flex-wrap{
+  display:flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.grid-1{
+  border:1px solid #ccc;
+  width:350px;
+  height:330px;
+  margin-bottom:30px;
+}
+.course-img{
+  width:100%;
+  height:330px;
+}
+
+/*-----------------------------------------Services ---------------------*/
+
+.service-img{
+  width:100%;
+  height:250px;
+}
+
+.grid-11{
+  border:1px solid #ccc;
+  width:50%;
+  margin:0px auto;
+  padding:20px;
+  
+}
+
+.grid-11 label{
+  margin-bottom:20px;
+  display:inline-block;
+  margin-left:4px;
+  /*width:25px;*/
+}
+
+.grid-11 input{
+  margin-left:50px;
+  width:70%; height:30px;
+  display:inline-block;
+  
+}
+
+.mt-3{
+  margin-bottom:3px ;
+}
+.btn{
+  padding:5px;
+  background-color:#052c52;
+  color:#fff;
+  /* margin-right: 35px; */
+  margin-right: -109px;
+}
+
+/*------------------------------------------Contact ------------------------------*/
+.grid-contact{
+  width:50%;
+}
+.contact-heading{
+  font-size:40px;
+  font-weight:600;
+}
+.font{
+  font-weight:normal;
+  text-align:center;
+  line-height:5px;
+}
+
+.form label{
+      width:100px;
+      display:inline-block;
+      font-size:20px;
+}
+
+.form input {
+  margin-bottom:25px;
+  display:inline-block;
+  padding:10px;
+}
+
+.ml-10{
+  margin-left:25px;
+}
+.mt-5x{
+  margin-top:15px;
+}
+
+/*--------------------------------------------Footer------------------*/
+
+.footer-img{
+  width:100%;
+  height:250px;
+}
+
+.bg-footer{
+  background-color:#052c52;
+  color:#fff;
+}
+
+.d-flex{
+  display:flex;
+}
+
+.w-50p{
+  width:50%;
+}
+.w-25p{
+  width:25%;
+}
+.quick-links{
+  /*margin:0px 25px;*/
+  margin: -15px 90px;
+}
+
+/*.footer-font{*/
+/*  font-weight:normal;*/
+/*  text-align:center;*/
+/*  line-height:30px;*/
+/*  text-align:justify;*/
+/*}*/
+
+.container-footer{
+    container:0px 7%;
+}
+
+
+/*---------------------------------------------Placements------------*/
+.p-flex{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.p-img{
+  width:80%;
+  height:150px;
+ border-radius:50%;
+ margin-top:65px;
+ border-color:#fff;
+ border-color: #ff0000;
+ border-radius: #fff;
+ border:3px solid #fff;
+ 
+ 
+ 
+ 
+}
+
+.p-grid{
+  border:1px solid #ccc;
+  width:350px;
+  height:330px;
+  margin-bottom:30px;
+  background-color:#052c52;
+  
+  
+}
+
+.pp-grid{
+  color:#fff;
+  text-align:center;
+  line-height:21px;
+}
